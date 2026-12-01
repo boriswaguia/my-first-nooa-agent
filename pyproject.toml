@@ -1,0 +1,16 @@
+[project]
+name = "my-first-nooa-agent"
+version = "0.1.0"
+description = "A small learning project for the NOOA agent framework"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "nooa",
+    "python-dotenv",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+# Use the local checkout of the framework (editable: changes there show up here).
+nooa = { path = "../labs-OO-Agents", editable = true }
