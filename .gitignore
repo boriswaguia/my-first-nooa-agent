@@ -2,3 +2,5 @@
 .venv/
 __pycache__/
 traces/
+# created by a VS Code extension, not part of this project
+.github/modernize/

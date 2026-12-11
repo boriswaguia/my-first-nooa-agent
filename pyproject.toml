@@ -1,16 +1,14 @@
 [project]
-name = "my-first-nooa-agent"
+name = "nooa-vs-claude-agent-sdk"
 version = "0.1.0"
-description = "A small learning project for the NOOA agent framework"
+description = "The same expense-review agent built twice: with nooa and with the Claude Agent SDK"
+readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
-    "nooa",
-    "python-dotenv",
+    "claude-agent-sdk>=0.2.192",
+    "nooa>=0.0.13",
+    "python-dotenv>=1.0",
 ]
 
 [tool.uv]
 package = false
-
-[tool.uv.sources]
-# Use the local checkout of the framework (editable: changes there show up here).
-nooa = { path = "../labs-OO-Agents", editable = true }
